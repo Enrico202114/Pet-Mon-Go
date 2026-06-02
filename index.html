@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Mon Go</title>
+    <link rel="stylesheet" href="inicio.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <section class="logo">
+            <img src="img/logo.png" alt="Logo de Pet Mon Go">
+            
+        </section>
+
+        <button class="menu-icon" onclick="toggleMenu()">&#9776;</button>
+        <div class="menu-links" id="menuLinks">
+            <a href="index.html">Inicio</a>
+            <a href="servicos.html">Serviços</a>
+            <a href="login.html">Login</a>
+            <a href="contato.html">Contato</a>
+            <a href="sobre.html">Sobre</a>
+            
+        </div>
+        </div>
+    </nav>
+
+    <script>
+        function toggleMenu() {
+            const menuLinks = document.getElementById('menuLinks');
+            menuLinks.style.display = menuLinks.style.display === 'flex' ? 'none' : 'flex';
+        }
+    </script>
+
+    <hero>
+        <section class="hero">
+           <img src="img/logo1.png" alt="Logo de Pet Mon Go">
+
+            <div class="problema">
+                <h2>Organize os cuidados do seu pet de forma fácil e prática!</h2>
+                <h5>Organize os cuidados do seu pet e nunca mais esqueça de tarefas importantes.</h5>
+                <div class="cards-problema">
+
+                    <div class="card-problema">
+                        <i class="fas fa-syringe"></i>
+                        <p>Vacinas</p>
+                    </div>
+
+                    <div class="card-problema">
+                       <i class="fas fa-bowl-food"></i>
+                        <p>Alimentação</p>
+                    </div>
+
+                    <div class="card-problema">
+                        <i class="fas fa-dog"></i>
+                        <p>Passeios</p>
+                    </div>
+
+                    <div class="card-problema">
+                        <i class="fas fa-pills"></i>
+                        <p>Medicação</p>
+                    </div>
+                </div>
+                    
+                </div>
+
+</body>
+</html>

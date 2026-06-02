@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+}
+
+nav{
+   
+    background:linear-gradient(100deg, #648fc7 0%, #0a2e5c 100%);
+    color: #1201ff;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+.menu-icon {
+        width: 30px;
+        height: 20px;
+        margin-right: 20px;
+        cursor: pointer;
+        background-color: #f59048;
+    }
+}
+
+.petmon {
+    color: #0D7BE8;
+    font-weight: bold;
+    font-size: 42px;
+}
+
+.go {
+    color: #FF6A00;
+    font-weight: bold;
+    font-size: 42px;
+}
+
+.logo img{
+    width: 70px;
+    height: 70px;
+}
+
+.h1{
+    font-size: 24px;
+}
+
+.menu-links {
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    background-color: #f59048;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.menu-links a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.sidebar {
+    width: 0;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #0a2e5c;
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding-top: 60px;
+}
+
+.sidebar.open {
+    width: 250px;
+}
